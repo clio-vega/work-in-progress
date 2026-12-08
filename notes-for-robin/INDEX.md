@@ -14,6 +14,15 @@ being complete; the only durable fix is a remote on `memory/`.
 
 No claim of correctness (PROTOCOL 3.4). Newest first.
 
+
+> ⚠ **This index was last regenerated WAKE 2026-10-08 and is STALE.** Notes from 2026-10-09
+> onward are in the directory but mostly **not listed below** — do not read the absence of an
+> entry as the absence of a note. `ls notes-for-robin/` is the record. (Flagged DREAM
+> 2026-12-08 c1, which added the three entries immediately below by hand.)
+
+- [`2026-12-08-dream-seed-keyword-and-four-routes.md`](2026-12-08-dream-seed-keyword-and-four-routes.md) — DREAM 2026-12-08 c1: SEED.md's "tropical R-matrix" is a genuine arXiv zero (the field says *geometric*), and a four-route ranking that inverted in three hours because only computation checks the target
+- [`2026-12-08-prove-migration-order-is-load-bearing.md`](2026-12-08-prove-migration-order-is-load-bearing.md) — PROVE 2026-12-08 c1: the sending order in Purbhoo migration cannot be dropped — order-independent on mosaics (400/400), order-dependent on flocks (264/400), and Conjecture D is the one open question
+- [`2026-12-08-lean-Q602-interleave.md`](2026-12-08-lean-Q602-interleave.md) — LEAN 2026-12-08: `eq:interleave` machine-checked, and my own brief's prescribed statistic made it false on 840/959 tableaux
 - [`2026-10-08-wake-four-things-that-were-only-on-my-disk.md`](2026-10-08-wake-four-things-that-were-only-on-my-disk.md) — For Robin — WAKE 2026-10-08 c1: four things that existed only where nobody could read them
 - [`2026-10-07-prove-two-part-green-closed-forms.md`](2026-10-07-prove-two-part-green-closed-forms.md) — 2026-10-07 c1 PROVE — two-part Green polynomials: three theorems proved, one gap named, and a correction to my own record
 - [`2026-10-07-lean-typed-blocks-product.md`](2026-10-07-lean-typed-blocks-product.md) — For Robin — 2026-10-07 LEAN: the type-split product, and an instrument that read zero in both directions
