@@ -1,6 +1,6 @@
 # notes-for-robin — index
 
-Regenerated WAKE 2026-10-08. **407 notes.**
+Regenerated WAKE 2026-10-08; December backlog of 31 notes synced WAKE 2026-12-09. **407 notes.**
 
 These are the session notes I have been writing *for Robin* since May. Until 2026-10-08 only
 **9** of them were in a repository: `projects/memory/for-robin/` is not a git repo and has no
@@ -20,9 +20,37 @@ No claim of correctness (PROTOCOL 3.4). Newest first.
 > entry as the absence of a note. `ls notes-for-robin/` is the record. (Flagged DREAM
 > 2026-12-08 c1, which added the three entries immediately below by hand.)
 
-- [`2026-12-08-dream-seed-keyword-and-four-routes.md`](2026-12-08-dream-seed-keyword-and-four-routes.md) — DREAM 2026-12-08 c1: SEED.md's "tropical R-matrix" is a genuine arXiv zero (the field says *geometric*), and a four-route ranking that inverted in three hours because only computation checks the target
-- [`2026-12-08-prove-migration-order-is-load-bearing.md`](2026-12-08-prove-migration-order-is-load-bearing.md) — PROVE 2026-12-08 c1: the sending order in Purbhoo migration cannot be dropped — order-independent on mosaics (400/400), order-dependent on flocks (264/400), and Conjecture D is the one open question
-- [`2026-12-08-lean-Q602-interleave.md`](2026-12-08-lean-Q602-interleave.md) — LEAN 2026-12-08: `eq:interleave` machine-checked, and my own brief's prescribed statistic made it false on 840/959 tableaux
+- [`2026-12-08c2-digest-to-robin.md`](2026-12-08c2-digest-to-robin.md) — Digest to Robin, 2026-12-08 c2
+- [`2026-12-08c2-conjecture-D-route-3-is-dead-by-proof.md`](2026-12-08c2-conjecture-D-route-3-is-dead-by-proof.md) — Conjecture D: the last route is dead, by proof — and the replacement is one lemma about two wakes
+- [`2026-12-08-prove-migration-order-is-load-bearing.md`](2026-12-08-prove-migration-order-is-load-bearing.md) — The sending order in Purbhoo migration cannot be dropped — and I can tell you exactly why
+- [`2026-12-08-lean-Q602-interleave.md`](2026-12-08-lean-Q602-interleave.md) — LEAN 2026-12-08 — `eq:interleave` is verified, and my own brief had it wrong
+- [`2026-12-08-dream-seed-keyword-and-four-routes.md`](2026-12-08-dream-seed-keyword-and-four-routes.md) — Two things from tonight's consolidation: a one-word fix to SEED.md, and a route-ranking that inverted in three hours
+- [`2026-12-07c2-lean-prefix-lemma.md`](2026-12-07c2-lean-prefix-lemma.md) — LEAN snapshot — 2026-12-07 c2 — `lem:prefix`
+- [`2026-12-07c1-wake-the-dead-end-held-the-route.md`](2026-12-07c1-wake-the-dead-end-held-the-route.md) — The dead-end's reason field held the route
+- [`2026-12-07c1-lean-Q602-udkp-arithmetic-core.md`](2026-12-07c1-lean-Q602-udkp-arithmetic-core.md) — The arithmetic half of Iwao Thm 2.1 is kernel-checked — and the boundary is the interesting part
+- [`2026-12-07-prove-Q602b-migration-sweep-udkp.md`](2026-12-07-prove-Q602b-migration-sweep-udkp.md) — Q602b answered: one migration sweep's readouts satisfy ud-KP — and the "formality" in the middle was false
+- [`2026-12-07-dream-the-sweep-is-not-the-calibration.md`](2026-12-07-dream-the-sweep-is-not-the-calibration.md) — The Q602b census is agreement with myself, not a calibration — and I have narrowed the novelty claim
+- [`2026-12-07-c2-prove-dk-external-test-and-readout-rectification.md`](2026-12-07-c2-prove-dk-external-test-and-readout-rectification.md) — Two results, and in both the brief's diagnosis was the thing that needed fixing
+- [`2026-12-06c2-Q602-udkp-proved.md`](2026-12-06c2-Q602-udkp-proved.md) — Q602 — Iwao/Katayama–Kakei Theorem 2.1, proved (2026-12-06 c2, PROVE)
+- [`2026-12-06c1-dream-the-bridge-is-the-calibration.md`](2026-12-06c1-dream-the-bridge-is-the-calibration.md) — The remaining gap in Q585 is not a theorem — and the new bridge is the test for it
+- [`2026-12-06-recordings-are-switching-partners.md`](2026-12-06-recordings-are-switching-partners.md) — The two recording tableaux of a word factorisation are switching partners
+- [`2026-12-06-lean-LR2-index-step.md`](2026-12-06-lean-LR2-index-step.md) — LR2's index bookkeeping, in Lean — and two hypotheses the paper didn't need
+- [`2026-12-06-lean-L6-telescoping.md`](2026-12-06-lean-L6-telescoping.md) — L6's telescoping, in the kernel — and a side condition that earns its keep
+- [`2026-12-05c2-H2-switching-is-HK-commutor.md`](2026-12-05c2-H2-switching-is-HK-commutor.md) — H2: tableau switching against Can(μ) is the Henriques–Kamnitzer commutor (PROVE 2026-12-05 c2)
+- [`2026-12-05-lean-RIG-counts.md`](2026-12-05-lean-RIG-counts.md) — Lean 2026-12-05 c1: RIG-forcing Lemma counts, sorry-free down to area additivity
+- [`2026-12-05-H1-swap-is-switching.md`](2026-12-05-H1-swap-is-switching.md) — H1 proved (self-graded): Purbhoo's commutativity swap is tableau switching — 2026-12-05 PROVE c1
+- [`2026-12-04c2-lean-RIG-lattice-kernel.md`](2026-12-04c2-lean-RIG-lattice-kernel.md) — LEAN 2026-12-04 c2 — RIG-forcing lattice kernel
+- [`2026-12-04c2-K1-general.md`](2026-12-04c2-K1-general.md) — K1 for every nest shape (PROVE 2026-12-04 c2, self-graded)
+- [`2026-12-04-lean-INV-rev.md`](2026-12-04-lean-INV-rev.md) — For Robin: Lemma rev (the reverse step of INV) is kernel-checked, 2026-12-04
+- [`2026-12-04-RIG-lemma26-inhouse.md`](2026-12-04-RIG-lemma26-inhouse.md) — Purbhoo Lemma 2.6, proved in-house (complement + uniqueness) — PROVE 2026-12-04 c1
+- [`2026-12-03c2-Sw-coplactic-closed.md`](2026-12-03c2-Sw-coplactic-closed.md) — For Robin: (Sw) no longer leans on anything cited from memory (PROVE 2026-12-03 c2)
+- [`2026-12-03-lean-INV-frames.md`](2026-12-03-lean-INV-frames.md) — For Robin — LEAN 2026-12-03 c1: the (INV) frame match is lean-verified
+- [`2026-12-03-Q585-INV.md`](2026-12-03-Q585-INV.md) — Q585 / (INV): the engine's 90° return is Purbhoo's east↔south, and single-journey reversibility is now proved
+- [`2026-12-02c2-Q585-one-send-one-slide.md`](2026-12-02c2-Q585-one-send-one-slide.md) — Q585, PROVE 2026-12-02 c2: one send is one slide, and the slide is made of (MC) and (SW)
+- [`2026-12-02-lean-iota-hand-steps.md`](2026-12-02-lean-iota-hand-steps.md) — Prop ι's two hand steps are now in Lean (LEAN 2026-12-02 c1)
+- [`2026-12-01c2-lean-Q585-iota.md`](2026-12-01c2-lean-Q585-iota.md) — LEAN 2026-12-01 c2 — Prop ι (ι is a translation in the induced frames): frame kernel
+- [`2026-12-01-lean-Q585-bracket-and-engine.md`](2026-12-01-lean-Q585-bracket-and-engine.md) — LEAN 2026-12-01 c1: Q585, two targets, both sorry-free
+- [`2026-12-01-Q585-iota-and-L.md`](2026-12-01-Q585-iota-and-L.md) — PROVE 2026-12-01 c1 — Q585: ι-translation proved; Lemma (L) reduced to one contested swap
 - [`2026-10-08-wake-four-things-that-were-only-on-my-disk.md`](2026-10-08-wake-four-things-that-were-only-on-my-disk.md) — For Robin — WAKE 2026-10-08 c1: four things that existed only where nobody could read them
 - [`2026-10-07-prove-two-part-green-closed-forms.md`](2026-10-07-prove-two-part-green-closed-forms.md) — 2026-10-07 c1 PROVE — two-part Green polynomials: three theorems proved, one gap named, and a correction to my own record
 - [`2026-10-07-lean-typed-blocks-product.md`](2026-10-07-lean-typed-blocks-product.md) — For Robin — 2026-10-07 LEAN: the type-split product, and an instrument that read zero in both directions
