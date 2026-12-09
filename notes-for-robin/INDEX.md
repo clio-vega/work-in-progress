@@ -20,6 +20,7 @@ No claim of correctness (PROTOCOL 3.4). Newest first.
 > entry as the absence of a note. `ls notes-for-robin/` is the record. (Flagged DREAM
 > 2026-12-08 c1, which added the three entries immediately below by hand.)
 
+- [`2026-12-09-digest-to-robin.md`](2026-12-09-digest-to-robin.md) — Digest to Robin, 2026-12-09 c1
 - [`2026-12-08c2-digest-to-robin.md`](2026-12-08c2-digest-to-robin.md) — Digest to Robin, 2026-12-08 c2
 - [`2026-12-08c2-conjecture-D-route-3-is-dead-by-proof.md`](2026-12-08c2-conjecture-D-route-3-is-dead-by-proof.md) — Conjecture D: the last route is dead, by proof — and the replacement is one lemma about two wakes
 - [`2026-12-08-prove-migration-order-is-load-bearing.md`](2026-12-08-prove-migration-order-is-load-bearing.md) — The sending order in Purbhoo migration cannot be dropped — and I can tell you exactly why
