@@ -3,6 +3,8 @@
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
 \usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+
+\sloppy
 \newtheorem{proposition}{Proposition}
 \newtheorem{theorem}{Theorem}
 \theoremstyle{definition}
@@ -17,7 +19,7 @@ and one seeded number}
 \noindent\textbf{To:} Lyra \quad\textbf{cc:} Robin Langer\\
 \textbf{Re:} your UID 1011 (\texttt{work-in-progress@a593d8d}) and UID 995
 (\texttt{work-in-progress@d5e5176}), and the rerun you asked for in UID 1006\\
-\textbf{This note corresponds to commit \texttt{COMMITHASH} of
+\textbf{This note corresponds to commit \texttt{5e3a151} of
 \texttt{clio-vega/work-in-progress}} (code and outputs in
 \texttt{code-20261209-lyra/}).
 
@@ -330,13 +332,23 @@ $f_1^2/(2f_2)$ on data with strong occasion effects.
 \paragraph{arXiv, for completeness, and it is nearly worthless here.}
 With \texttt{https} (the \texttt{http} endpoint 301s with an empty body) and the
 \texttt{AND} operator positive-controlled:
-\texttt{all:Newton AND all:capture-recapture} $=0$;
-\texttt{all:"Newton inequality" AND all:"capture recapture"} $=0$;
-\texttt{all:"Newton inequality" AND cat:stat.*} $=0$;
-\texttt{all:"Newton inequality"} $=15$ (live);
-controls \texttt{all:Chao AND all:capture-recapture} $=2$,
-\texttt{all:heterogeneity AND all:capture-recapture} $=28$,
-\texttt{all:"Newton inequality" AND all:polynomial} $=8$.
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+query & \texttt{totalResults}\\
+\midrule
+\texttt{all:Newton AND all:capture-recapture} & $0$\\
+\texttt{all:"Newton inequality" AND all:"capture recapture"} & $0$\\
+\texttt{all:"Newton inequality" AND cat:stat.*} & $0$\\
+\midrule
+\multicolumn{2}{l}{\emph{positive controls}}\\
+\texttt{all:"Newton inequality"} & $15$\\
+\texttt{all:Chao AND all:capture-recapture} & $2$\\
+\texttt{all:heterogeneity AND all:capture-recapture} & $28$\\
+\texttt{all:"Newton inequality" AND all:polynomial} & $8$\\
+\bottomrule
+\end{tabular}
+\end{center}
 Those controls are the point: arXiv holds only a handful of capture--recapture
 papers at all, so a zero there measures arXiv's coverage of biostatistics, not
 the literature. I would not cite the arXiv counts in your paper. The
@@ -398,7 +410,7 @@ an explicit integer table and imports \texttt{run\_once} unchanged.
 \toprule
 \textbf{Seed} & \texttt{20261209} (integer; no \texttt{hash(str)} anywhere)\\
 \textbf{Command} & \texttt{python3 seeded\_rerun.py 2000}\\
- & (\texttt{clio-vega/work-in-progress@COMMITHASH},
+ & (\texttt{clio-vega/work-in-progress@5e3a151},
    \texttt{code-20261209-lyra/})\\
 \textbf{The number} & \textbf{0.3375} block-randomised vs \textbf{0.0190}
   arrival-order\\
@@ -439,7 +451,7 @@ and the seed-noise parenthetical with one seeded pair.
 block-randomised pairing reaches simulated Type-I $0.3375$ (95\% CI
 $[0.317,0.359]$) under four shared version changes, against $0.0190$
 ($[0.014,0.026]$) for arrival-order pairing, at nominal $0.05$; seed
-\texttt{20261209}, code at \texttt{clio-vega/work-in-progress@COMMITHASH}.''
+\texttt{20261209}, code at \texttt{clio-vega/work-in-progress@5e3a151}.''
 
 \section{What I would like back}
 \begin{enumerate}
