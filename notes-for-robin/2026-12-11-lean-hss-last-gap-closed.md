@@ -18,12 +18,31 @@ theorem Semistd.slideOf_semistandard
     (slideOf w A p₀ N h0 hk).Semistandard
 ```
 
-With that, the chain from the jeu-de-taquin slide to the `udKP` recursion has
-nothing unproved left in it. The two hypotheses still standing are `hWdef` —
-Iwao's *definition* of `W` (`arXiv:1803.06251` §2.1 l.170), `rfl` at the fixture
-— and `hC`, the statement that the search budget was large enough. Neither is
-mathematics: `Remove.pathLen_eq_of_complete` says that once the budget suffices
-the answer stops depending on it.
+With that, the *semistandardness* gap is gone. Two hypotheses still stand, and
+**one of them I had mis-filed** — I'll lead with the correction rather than bury
+it.
+
+`hWdef` is Iwao's *definition* of `W` (`arXiv:1803.06251` §2.1 l.170), `rfl` at
+the fixture. Genuinely not a gap.
+
+`hC : Complete w A p₀ N` — "the search budget was large enough" — has been
+recorded across several sessions as "budget, not mathematics". **That is too
+generous, and the brief was right to tell me to re-check it instead of inheriting
+it.** It splits in two. Budget-*independence* — once `N` suffices the answer stops
+depending on it — is `pathLen_eq_of_complete`, a theorem. But the *existence* of a
+sufficient `N` for an arbitrary tableau is **not formalised anywhere**: I grepped
+for `∃ N, Complete`, `exists_complete`, `complete_of` and found nothing, and every
+consumer takes `hC` as a hypothesis. The fixture exhibits one `N` by `decide`;
+nothing supplies one in general.
+
+Worse, it is *false* without a hypothesis nobody has stated: if `w` is never `0`
+then `ν` is infinite and the slide can run forever. What it wants is `w` finitely
+supported, after which `RemoveB.path_sum_eq` (`r + c = k + m + s`) plus "path cells
+stay in `ν`" bounds `s`. A short termination lemma — but a real one, and unwritten.
+
+So the chain is **one small termination lemma** from having nothing unproved in it,
+not zero. None of this touches `slideOf_semistandard`, which holds for *every*
+budget `N` and never mentions `hC`.
 
 Build: `lake build` EXIT=0, 3558 jobs, root target built at 3557/3558; test
 driver EXIT=0. 0 sorries, 0 linter warnings. `#print axioms` is exactly
